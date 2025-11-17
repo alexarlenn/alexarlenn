@@ -12,7 +12,7 @@ My contacts:
 * ✉ [8asha02@gmail.com](mailto:8asha02@gmail.com) 
 
 ---
-### Skills :hammer_and_wrench:
+## Skills :hammer_and_wrench:
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
